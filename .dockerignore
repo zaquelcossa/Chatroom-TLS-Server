@@ -1,0 +1,4 @@
+target/
+.git/
+certs/key.pem
+certs/identity.p12
